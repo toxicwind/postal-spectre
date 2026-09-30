@@ -1,0 +1,33 @@
+{
+  "name": "postal-spectre",
+  "version": "1.0.0",
+  "description": "USPS Automation Presort Normalization, Permit Indicia Classification, and Spatial Layout Ingestion Engine",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./core": {
+      "types": "./src/core/postal-indicium.d.ts",
+      "import": "./src/core/postal-indicium.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:bun": "bun test"
+  },
+  "keywords": [
+    "usps",
+    "postal-indicia",
+    "presort",
+    "ocr",
+    "direct-mail",
+    "bun",
+    "sovereign"
+  ],
+  "author": "Sovereign Intelligence Lab",
+  "license": "MIT"
+}
